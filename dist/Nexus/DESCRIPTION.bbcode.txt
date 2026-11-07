@@ -1,14 +1,12 @@
 [size=5][b]FINAL FANTASY RESONANCE - Faithful English Retranslation[/b][/size]
-[i]The whole script, retranslated straight from the Japanese.[/i]
+[i]The game's script, retranslated directly from the original Japanese.[/i]
 
-[size=4][b]What is this?[/b][/size]
-I didn't like the official English. It adds slang, accents, jokes and lines that just aren't in the Japanese. So I retranslated the script from the original Japanese to say what the characters actually say. Same meaning, same personalities, just normal English.
+[size=4][b]About[/b][/size]
+This mod replaces the English text with a new translation of the Japanese script. It aims to keep the original meaning, tone and character personalities, without the added slang, accents and rewritten lines of the official localization. Japanese voices are recommended, since the text matches what the characters say.
 
-I'd recommend playing with [b]Japanese voices[/b], since the text now matches what they're saying.
+[b][color=#ff9900]AI-assisted translation.[/color][/b] Translated with an AI model (Claude, by Anthropic) from the Japanese, then reviewed against the Japanese and checked for consistency. It is not a professional translation, so occasional mistakes are possible. Play-tested through [b]Chapter 5 and part of Chapter 6[/b]; later chapters were checked as text only.
 
-[b][color=#ff9900]Heads up: this is an AI-assisted translation.[/color][/b] It was translated with an AI model (Claude, by Anthropic) from the Japanese, then checked again against the Japanese and for consistency. It's not a professional translation, so there will be the odd mistake. I've played through [b]Chapter 5 and part of Chapter 6[/b] with it. Later chapters were checked as text only.
-
-[size=4][b]Quick comparison[/b][/size]
+[size=4][b]Comparison[/b][/size]
 Chapter 2 opening (no spoilers):
 [quote][b]Official:[/b] Aye, my pleasure—took extra care at the helm. Can't have anything happen to knights of Grandshelt now, can we?
 [b]This mod:[/b] I had a knight of Grandshelt aboard, so it would've been trouble if anything happened. I put my all into steering.
@@ -16,46 +14,43 @@ Chapter 2 opening (no spoilers):
 [b]Official:[/b] ...It's a whole city made of steel—sticks out like a silvery sore thumb. Ya can't miss it.
 [b]This mod:[/b] ...It's a city made of steel, so you'll know it right away.[/quote]
 
-[size=4][b]Which file do I get? (Install only ONE)[/b][/size]
+[size=4][b]Which file? (Install only ONE)[/b][/size]
 [list]
 [*][b]Main file (recommended):[/b] everything is retranslated from the Japanese: the story, plus names, items, menus and descriptions.
-[*][b]Story Only:[/b] only the story is retranslated: what characters say, NPC chatter and quest text. Everything else (names, items, menus, descriptions) is the normal official English, same as the unmodded game.
+[*][b]Story Only:[/b] only the story is retranslated: dialogue, NPC chatter and quest text. Everything else (names, items, menus, descriptions) is the official English, the same as the unmodded game.
 [/list]
-[b][color=#ff9900]Don't install both.[/color][/b] They use the same file names, so whichever you install last just replaces the other. To switch, remove one and install the other. It's fine to do mid-playthrough.
+[b][color=#ff9900]Don't install both.[/color][/b] They use the same file names, so the one installed last replaces the other. To switch, remove one and install the other; this is safe mid-playthrough.
 
-Using [url=https://www.nexusmods.com/finalfantasyresonance/mods/3]Detailed Item and Skill Description[/url]? Use [b]Story Only[/b]. It works with that mod as-is. The main file replaces those descriptions, so the two don't mix.
+Using [url=https://www.nexusmods.com/finalfantasyresonance/mods/3]Detailed Item and Skill Description[/url]? Use [b]Story Only[/b]. It works with that mod as-is. The main file replaces those descriptions, so the two can't be combined.
 
-The old 1.1 "Official Ability Names" file is still under Old files if you want it, but it's not updated anymore.
+The older 1.1 "Official Ability Names" file is still available under Old files, but it is no longer updated.
 
-[size=4][b]About the names[/b][/size]
-In the main file, names follow the Japanese. That includes classic series stuff like Tina, Kururu, Melton, Phoenix Tail and Sabotender, and this game's own terms (e.g. "Temples" instead of "Shrines"), so some names won't match guides or wikis. The only exception is returning characters whose English names are just spellings of their Japanese ones (Firion, Bartz). Those stay as they are.
+[size=4][b]Names[/b][/size]
+In the main file, names follow the Japanese, including classic series terms (e.g. Tina, Kururu, Melton, Phoenix Tail, Sabotender) and this game's own terms (e.g. "Temples" instead of "Shrines"), so some names differ from guides and wikis. Returning characters whose English names are already spellings of their Japanese names (e.g. Firion, Bartz) keep those names. For the official names, use Story Only.
 
-If you'd rather have the familiar official names, use Story Only. I'm not changing the names any further.
-
-Battle voice lines are audio only (the game has no text for them), so there's nothing to translate there.
+Battle voice lines are audio only (the game has no text for them), so they aren't translated.
 
 [size=4][b]Requirements[/b][/size]
-FINAL FANTASY RESONANCE [b]version 1.0.1.0[/b] (Steam), with the text language set to [b]English[/b]. PC only.
+FINAL FANTASY RESONANCE [b]version 1.0.1.0[/b] (Steam, PC), with the text language set to [b]English[/b].
 
 [size=4][b]Install / uninstall[/b][/size]
-[b]Vortex:[/b] click "Mod Manager Download" and enable it.
+[b]Vortex:[/b] click "Mod Manager Download" and enable the mod.
 [b]Manual:[/b] copy the [b]FFRS[/b] folder from the archive into the game's folder (Steam: right-click the game > Manage > Browse local files) and merge. You should end up with three [i]zz_FFRS_Retranslation_P[/i] files in:
 [code]FINAL FANTASY RESONANCE\FFRS\Content\Paks\~mods\[/code]
-[b]Steam Deck / Linux:[/b] same files, same folder. I haven't tested it, but it's just data files, so it should work the same under Proton.
+[b]Steam Deck / Linux:[/b] same files, same folder. Untested, but it's data files only, so it should work the same under Proton.
 [b]Uninstall:[/b] disable it in Vortex, or delete the three files.
 
-It only changes text. No gameplay changes, no programs, and it won't touch your saves. It will conflict with other mods that change the game's text. If a game update breaks something, just remove it.
+[size=4][b]Compatibility[/b][/size]
+Text only: no gameplay changes, no programs or scripts, and saves are not affected. Conflicts with other mods that change the game's text. If a game update causes problems, remove the mod.
 
-[size=4][b]Support (please read)[/b][/size]
-I made this for my own playthrough. All I really wanted was a faithful translation of the story. The rest grew out of feedback, and 1.3 is the last big update I'm planning.
-
-It's provided [b]as is[/b]. I'm not planning new features or more versions, and I can't promise fixes or updates for future game patches. If you spot a line that's clearly wrong or runs off the text box, feel free to post it in the comments with a screenshot (spoiler tags please), but no guarantees.
+[size=4][b]Support[/b][/size]
+This mod is provided [b]as is[/b] and is complete as released. No new features or versions are planned, and updates for future game patches aren't guaranteed. If you find a clearly wrong line or text that runs past its box, you're welcome to post it in the comments with a screenshot (please use spoiler tags), but fixes aren't guaranteed.
 
 [size=4][b]Changelog[/b][/size]
 [b]1.3[/b] - Fixed dialogue lines and titles that ran past their boxes.
 [b]1.2[/b] - Tina, Kururu, Melton and ten classic series terms (e.g. Phoenix Tail) now use their Japanese names in the main file. Added Story Only, which replaces Official Ability Names and works with Detailed Item and Skill Description.
 [b]1.1[/b] - Consistency pass: items, skills and terms use the same name everywhere, and clue text matches across scenes. Added Official Ability Names.
-[b]1.0[/b] - First release.
+[b]1.0[/b] - Initial release.
 
 [size=4][b]Credits[/b][/size]
 [list]
@@ -66,4 +61,4 @@ It's provided [b]as is[/b]. I'm not planning new features or more versions, and 
 [/list]
 
 [size=4][b]Disclaimer[/b][/size]
-This is an [b]unofficial, non-commercial fan mod[/b]. It's not affiliated with, endorsed by, or sponsored by Square Enix, Epic Games or Anthropic. It's free and must never be sold, bundled into paid content or put behind a paywall. I don't earn anything from it (Donation Points are off for this mod). Please don't reupload it (see Permissions). You need your own legit copy of the game. The mod contains no game executables, only the modified text needed for the translation. If the rights holder asks me to take it down, I will. Use at your own risk.
+This is an [b]unofficial, non-commercial fan mod[/b]. It is not affiliated with, endorsed by, or sponsored by Square Enix, Epic Games or Anthropic. It is free and must never be sold, bundled into paid content or put behind a paywall. The author earns nothing from it (Donation Points are disabled for this mod). Reuploading is not permitted (see Permissions). You need your own legitimate copy of the game. The mod contains no game executables, only the modified text needed for the translation. If the rights holder requests removal, it will be taken down. Use at your own risk.
