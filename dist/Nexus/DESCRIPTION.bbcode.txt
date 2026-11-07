@@ -1,0 +1,66 @@
+[size=5][b]FINAL FANTASY RESONANCE - Faithful English Retranslation[/b][/size]
+[i]An unofficial fan retranslation of the whole script, made directly from the original Japanese.[/i]
+
+[size=4][b]About[/b][/size]
+This mod replaces the game's English text with a new translation of the [b]original Japanese script[/b]: same meaning, tone and character voices, in natural English, without the slang, dialects, jokes and rewrites the official localization added. Best with [b]Japanese voices[/b], since the text matches what characters actually say.
+
+[b][color=#ff9900]AI-assisted translation.[/color][/b] Translated with an AI model (Claude, by Anthropic) from the Japanese, then given a second full review against the Japanese plus a consistency pass, with automated checks on every line. It is [b]not[/b] a professional translation. "Faithful" describes the aim, not a guarantee: expect occasional mistakes. Play-tested in game through [b]Chapter 4 and partway into Chapter 5[/b]; later chapters were checked as text only, so a line may read oddly or run past its box.
+
+[size=4][b]Comparison[/b][/size]
+Chapter 2 opening (no spoilers):
+[quote][b]Official:[/b] Aye, my pleasure—took extra care at the helm. Can't have anything happen to knights of Grandshelt now, can we?
+[b]This mod:[/b] I had a knight of Grandshelt aboard, so it would've been trouble if anything happened. I put my all into steering.
+
+[b]Official:[/b] ...It's a whole city made of steel—sticks out like a silvery sore thumb. Ya can't miss it.
+[b]This mod:[/b] ...It's a city made of steel, so you'll know it right away.[/quote]
+
+[size=4][b]What's covered[/b][/size]
+All story scenes and side events (every chapter), NPC chatter, quest objectives and recaps, skills, items, equipment and system text: about 24,000 lines. A small part of the game's text can't be reached by this mod and stays official English (some trophy text, a few NPC lines; most of it appears unused).
+
+[b]Names:[/b] where this game's official English renamed something, this mod follows the Japanese, so some places, items, skills and titles differ from guides and wikis (e.g. "Temples", not "Shrines"). In the main file, names follow the Japanese, including classic series terms (e.g. Tina, Kururu, Melton, Phoenix Tail, Sabotender). The one exception: returning characters keep the series' English spelling of their Japanese names (Firion, Bartz). Prefer the familiar official names? Use Story Only. This is final. Character battle voice lines are audio only (the game has no text for them), so they aren't translated.
+
+[size=4][b]Files - install only ONE[/b][/size]
+[b][color=#ff9900]Pick one version. Installing both doesn't combine them; the files have the same names and the last one installed simply replaces the other.[/color][/b]
+[list]
+[*][b]Main file (recommended):[/b] the whole game follows the Japanese: story, dialogue, names, items, abilities, menus and descriptions.
+[*][b]Story Only (optional):[/b] the same story, dialogue, NPC chatter and quest text, but [b]everything else is the official English[/b]: all names (characters, items, abilities, enemies, places), menus, descriptions and tutorials. The story uses the official names too, so it matches the menus, guides and wikis.
+[/list]
+[i]The older 1.1 "Official Ability Names" file is still available under Old files for anyone who prefers it, but it isn't updated and doesn't include the 1.2 changes.[/i]
+[b]Switching:[/b] uninstall the one you have (disable it in Vortex, or delete the three files), then install the other. Safe to do mid-playthrough.
+
+[b]Using [url=https://www.nexusmods.com/finalfantasyresonance/mods/3]Detailed Item and Skill Description[/url]? Use Story Only.[/b] It works with that mod directly, and its official names match that mod's descriptions. The main file replaces those descriptions with its own, so the two don't combine.
+
+[i]No further variants or compatibility patches are planned.[/i]
+
+[size=4][b]Requirements[/b][/size]
+FINAL FANTASY RESONANCE [b]version 1.0.1.0[/b] (Steam), text language set to [b]English[/b]. Other game versions or text languages may show outdated or mixed text.
+
+[size=4][b]Install / uninstall[/b][/size]
+[b]Vortex:[/b] "Mod Manager Download", then enable.
+[b]Manual:[/b] copy the archive's [b]FFRS[/b] folder into the game's install folder (Steam: right-click the game > Manage > Browse local files), merging folders. You should end up with three [i]zz_FFRS_Retranslation_P[/i] files (.pak, .ucas, .utoc) in:
+[code]FINAL FANTASY RESONANCE\FFRS\Content\Paks\~mods\[/code]
+[b]Steam Deck / Linux:[/b] same files, same folder inside the game's install directory. Untested, but it's only data files, so it should work the same under Proton.
+[b]Uninstall:[/b] disable in Vortex, or delete the three files.
+
+[size=4][b]Compatibility[/b][/size]
+Text only: no gameplay changes, no programs or scripts, safe to add or remove mid-playthrough without affecting saves. Conflicts with other mods that change the game's text. If a game update breaks the text, remove the mod.
+
+[size=4][b]Support - please read[/b][/size]
+I made this for my own playthrough. The goal was simply a faithful translation of the [b]story and dialogue[/b]; the rest (names, the Story Only version) grew out of early feedback, and 1.2 is the last major revision.
+This mod is provided [b]as is[/b] and is [b]complete as released[/b]. No new features are planned, and there is no promise of fixes, updates or support for future game versions. You're welcome to report a clearly wrong line in the comments (screenshot, spoiler tags), but there's no guarantee it will be changed.
+
+[size=4][b]Changelog[/b][/size]
+[b]1.2[/b] - Tina, Kururu, Melton and ten classic series terms (e.g. Phoenix Tail) now use their Japanese names in the main file. The optional Official Ability Names file is replaced by Story Only (story translation, everything else official). Story Only works with Detailed Item and Skill Description.
+[b]1.1[/b] - Consistency pass: items, skills, commands and terms use the same name everywhere; clue and inscription text matches across scenes; a few long texts shortened. Added the optional Official Ability Names file.
+[b]1.0[/b] - Initial release.
+
+[size=4][b]Credits[/b][/size]
+[list]
+[*]FINAL FANTASY RESONANCE © SQUARE ENIX CO., LTD. All rights reserved. FINAL FANTASY and SQUARE ENIX are trademarks or registered trademarks of Square Enix Holdings Co., Ltd. The original Japanese script and all game content belong to Square Enix.
+[*]Unreal Engine is a trademark of Epic Games, Inc.
+[*]Modding tools used (not included): [url=https://github.com/trumank/retoc]retoc[/url] (trumank), [url=https://github.com/atenfyr/UAssetGUI]UAssetGUI / UAssetAPI[/url] (atenfyr), [url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url] (UE4SS-RE team).
+[*]Translation produced with Claude (Anthropic).
+[/list]
+
+[size=4][b]Disclaimer[/b][/size]
+This is an [b]unofficial, non-commercial fan modification[/b]. It is not affiliated with, endorsed by, or sponsored by Square Enix, Epic Games or Anthropic. It is free: it must never be sold, bundled into paid content or put behind a paywall, and it earns its author nothing (Donation Points are disabled for this mod). Reuploading is not permitted (see Permissions). You need your own legitimately purchased copy of the game. The mod contains no game executables and only the modified text needed for the translation. If the rights holder asks for this mod to be taken down, it will be taken down. Use at your own risk.
