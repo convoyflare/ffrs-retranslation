@@ -6,7 +6,7 @@ I didn't like the official English. It adds slang, accents, jokes and lines that
 
 I'd recommend playing with [b]Japanese voices[/b], since the text now matches what they're saying.
 
-[b][color=#ff9900]Heads up: this is an AI-assisted translation.[/color][/b] It was translated with an AI model (Claude, by Anthropic) from the Japanese, then checked again against the Japanese and for consistency. It's not a professional translation, so there will be the odd mistake. I've played through [b]Chapter 4 and part of Chapter 5[/b] with it. Later chapters were checked as text only.
+[b][color=#ff9900]Heads up: this is an AI-assisted translation.[/color][/b] It was translated with an AI model (Claude, by Anthropic) from the Japanese, then checked again against the Japanese and for consistency. It's not a professional translation, so there will be the odd mistake. I've played through [b]Chapter 5 and part of Chapter 6[/b] with it. Later chapters were checked as text only.
 
 [size=4][b]Quick comparison[/b][/size]
 Chapter 2 opening (no spoilers):
@@ -52,7 +52,7 @@ I made this for my own playthrough. All I really wanted was a faithful translati
 It's provided [b]as is[/b]. I'm not planning new features or more versions, and I can't promise fixes or updates for future game patches. If you spot a line that's clearly wrong or runs off the text box, feel free to post it in the comments with a screenshot (spoiler tags please), but no guarantees.
 
 [size=4][b]Changelog[/b][/size]
-[b]1.3[/b] - Fixed dialogue lines that ran past the text box.
+[b]1.3[/b] - Fixed dialogue lines and titles that ran past their boxes.
 [b]1.2[/b] - Tina, Kururu, Melton and ten classic series terms (e.g. Phoenix Tail) now use their Japanese names in the main file. Added Story Only, which replaces Official Ability Names and works with Detailed Item and Skill Description.
 [b]1.1[/b] - Consistency pass: items, skills and terms use the same name everywhere, and clue text matches across scenes. Added Official Ability Names.
 [b]1.0[/b] - First release.

@@ -214,6 +214,9 @@ HAND_FIXES = {
     "ST_QuestBoardTitle|QuestBoardTitle_2": [("The Wererat Parade", "The Dire Rat Parade")],
     "ST_QuestBoardTitle|QuestBoardTitle_18": [("Abtor Extermination", "Abtu Extermination")],
     "ST_QuestBoardTitle|QuestBoardTitle_24": [("Damier Demolition Work", "Damia Demolition Work")],
+    # text-box width (tools\ffrs_check_overflow.py --variant story-only): the official name is longer than ours and
+    # would push the line past the 3-line dialogue box
+    "ST_SubEv_StoneStatue|SubEv_StoneStatue_031": [("rends the sky; light fills all.", "rends the sky; all is light.")],
 }
 # (key, Japanese term) pairs that the check may not count, with the reason
 EXCEPTIONS = {}
