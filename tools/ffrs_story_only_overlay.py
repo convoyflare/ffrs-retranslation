@@ -217,6 +217,8 @@ HAND_FIXES = {
     # text-box width (tools\ffrs_check_overflow.py --variant story-only): the official name is longer than ours and
     # would push the line past the 3-line dialogue box
     "ST_SubEv_StoneStatue|SubEv_StoneStatue_031": [("rends the sky; light fills all.", "rends the sky; all is light.")],
+    "ST_MainProgress|MainProgress_103": [("Give the special Potion to the Village of Sunioo's chief",
+                                          "Give the Village of Sunioo chief the special Potion")],
 }
 # (key, Japanese term) pairs that the check may not count, with the reason
 EXCEPTIONS = {}

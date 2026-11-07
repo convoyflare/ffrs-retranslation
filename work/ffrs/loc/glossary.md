@@ -39,9 +39,9 @@ dwarf speech: ラリ → ", lali", ラリホー → "Lali-ho!". 水神様 the Wa
 水の守り人 Water Guardian(s), 神器 sacred treasure, 旧市街 Old Town, 水都 the water capital, 軍師 tactician, ドール湖 Lake Doll,
 エルナト Elnath, シェラタン Sheratan, 後輩クン "Junior" / 先輩 "senior" (Silvia).
 
-Chapter titles: 探求のはじまり The Beginning of the Search; 空の青さは変わらない The Blue of the Sky Never Changes;
-水の都を守る者 Those Who Guard the City of Water; 時の爪痕 Scars of Time; この旗に誓って By This Banner I Swear;
-明鏡 A Clear Mirror; 生命の夢の終わりに At the End of Life's Dream; 悲願の果てに At the End of a Long-Held Wish.
+Chapter titles: 探求のはじまり The Search Begins; 空の青さは変わらない The Sky Is Ever Blue;
+水の都を守る者 Water City Guardians; 時の爪痕 Scars of Time; この旗に誓って By This Banner I Swear;
+明鏡 A Clear Mirror; 生命の夢の終わりに End of Life's Dream; 悲願の果てに End of a Long-Held Wish (shortened in v1.3 to fit the title box).
 
 ## Glossary extension (names and terms collected from the full script)
 Policy: official English kept where it directly renders the katakana or is an established Final Fantasy name;
@@ -589,7 +589,7 @@ MRP → MRP
 新型魔導兵器 → New-Model Magitek Weapon
 暴走魔導兵器 → Rampaging Magitek Weapon
 A式魔導アーマー改 → A-Type Magitek Armor Kai
-野戦型A式魔導アーマー → Field-Type A-Type Magitek Armor
+野戦型A式魔導アーマー → Field A-Type Magitek Armor (v1.3, was Field-Type A-Type Magitek Armor)
 幽鬼兵 → Wraith Soldier
 強化幽鬼兵 → Enhanced Wraith Soldier
 近衛幽鬼兵 → Royal Guard Wraith Soldier
@@ -839,3 +839,10 @@ Chapter titles stay as listed above (longer than the official ones; not shortene
 
 #### v1.2c Cactuar-family decisions (2026-11-02, user-approved; romanized Japanese names in the style of Sabotender)
 ジャボテンダー → Jabotender; 超巨大ジャボテンダー → Colossal Jabotender; ミニテンダー → Minitender; メタルサボテン → Metal Saboten; メタルミニテン → Metal Miniten; メタルジャボテン → Metal Jaboten (were Jumbo/Mini/Metal Cactuar)
+
+#### v1.3 label-length decisions (2026-11-07; labels must fit their boxes: ATC titles <= 25 characters, other label tables <= the longest official entry)
+コロシアム初級/中級/上級/超上級踏破証書 → Beginner / Intermediate / Advanced / Expert Certificate (dropped "Colosseum")
+魔導船認証キー → Lunar Whale Access Key (was Lunar Whale Authentication Key; item name and tutorial)
+Nameplates: チョコボ車の御者 → Carriage Driver (dialogue still says "chocobo carriage driver"); 偽グランシェルト兵 → Impostor Soldier; 中級受付 → Intermediate Clerk
+Stat-screen labels only: 物理攻撃力 → Phys. Attack, 物理防御力 → Phys. Defense (descriptions keep Physical Attack/Defense)
+ATC titles, side-event quest titles and a few menu labels/footers were shortened in wording only (no term changes)
