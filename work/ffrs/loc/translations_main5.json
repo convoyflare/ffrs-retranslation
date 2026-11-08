@@ -5477,7 +5477,7 @@
 "ST_UnitTrait02|Trait_02_452": "Becomes enraged if it keeps taking attacks",
 "ST_UnitTrait02|Trait_02_453": "If the Elementals are defeated before self-destructing, it becomes cautious",
 "ST_UnitTrait02|Trait_02_456": "Counters when its weakness is hit with physical attacks a certain number of times",
-"ST_UnitTrait02|Trait_02_457": "Physical and Magic Defense rise when it takes a stance",
+"ST_UnitTrait02|Trait_02_457": "Physical and Magic Defense rise when he takes a stance",
 "ST_UnitTrait02|Trait_02_458": "Stores the elements of attacks it takes, and counters when enough has built up",
 "ST_UnitTrait02|Trait_02_459": "Goes on a rampage if the battle drags on",
 "ST_UnitTrait02|Trait_02_461": "Makes an extra attack if a certain amount of its Break Gauge is depleted between its actions",
