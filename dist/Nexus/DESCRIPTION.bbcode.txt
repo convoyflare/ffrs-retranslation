@@ -47,6 +47,7 @@ Text only: no gameplay changes, no programs or scripts, and saves are not affect
 This mod is provided [b]as is[/b] and is complete as released. No new features or versions are planned, and updates for future game patches aren't guaranteed. If you find a clearly wrong line or text that runs past its box, you're welcome to post it in the comments with a screenshot (please use spoiler tags), but fixes aren't guaranteed.
 
 [size=4][b]Changelog[/b][/size]
+[b]1.4[/b] - Main file: clearer wording for a few enemy traits, and trait pronouns now match the official English. (Story Only is unchanged and stays at 1.3.)
 [b]1.3[/b] - Fixed dialogue lines and titles that ran past their boxes.
 [b]1.2[/b] - Tina, Kururu, Melton and ten classic series terms (e.g. Phoenix Tail) now use their Japanese names in the main file. Added Story Only, which replaces Official Ability Names and works with Detailed Item and Skill Description.
 [b]1.1[/b] - Consistency pass: items, skills and terms use the same name everywhere, and clue text matches across scenes. Added Official Ability Names.
