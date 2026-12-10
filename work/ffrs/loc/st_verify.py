@@ -3,10 +3,10 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, r"C:\Users\<user>\Documents\FF Pixel Remaster Fix\tools")
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "tools"))
 import ffrs_stringtable as st  # noqa: E402
 
-WORK = Path(r"C:\Users\<user>\Documents\FF Pixel Remaster Fix\work\ffrs\loc")
+WORK = Path(__file__).resolve().parent
 tl = json.load(open(WORK / "translations.json", encoding="utf-8"))
 ok = bad = untouched_ok = untouched_bad = tables = 0
 for f in (WORK / "st_verify" / "out").rglob("ST_*.uexp"):

@@ -1,7 +1,7 @@
 # FFRS retranslation — worker brief
 
 You are translating FINAL FANTASY RESONANCE's Japanese script into English for a fan retranslation mod.
-Project root: `C:\Users\<user>\Documents\FF Pixel Remaster Fix`. Python: `%USERPROFILE%\miniconda3\python.exe -I`.
+Project root: the folder that holds `work\ffrs\loc` (`Documents\FF Resonance Retranslation`); use paths relative to it. Python: `%USERPROFILE%\miniconda3\python.exe -I`.
 
 ## Hard rules
 - **No spoilers in anything you report.** The user is mid-playthrough. Your final report contains only counts,

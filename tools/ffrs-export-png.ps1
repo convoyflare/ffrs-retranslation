@@ -2,9 +2,9 @@
 # Only textures listed in the patched folder are exported (the ones that were originally bilinear).
 # Layout at the end of the export: pixels, SizeX, SizeY, SizeZ, 12 zero bytes, package tag.
 param(
-    [string]$Legacy  = "C:\Users\<user>\Documents\FF Pixel Remaster Fix\work\ffrs\legacy",
-    [string]$Patched = "C:\Users\<user>\Documents\FF Pixel Remaster Fix\work\ffrs\patched",
-    [string]$Out     = "C:\Users\<user>\Documents\FF Pixel Remaster Fix\work\ffrs\original_png"
+    [string]$Legacy  = "$PSScriptRoot\..\work\ffrs\legacy",
+    [string]$Patched = "$PSScriptRoot\..\work\ffrs\patched",
+    [string]$Out     = "$PSScriptRoot\..\work\ffrs\original_png"
 )
 Add-Type -AssemblyName System.Drawing
 $ok = 0; $bad = @()
