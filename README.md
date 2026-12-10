@@ -109,7 +109,7 @@ See `NOTES.md` for details.
 
 © 2026 convoyflare. The translation and tools are released under the [MIT License](LICENSE): you may use, change and share them, **as long as the copyright notice and credit to convoyflare are kept**.
 
-The license covers only convoyflare's own work. Game content and third-party tools stay under their owners' terms.
+The license covers only convoyflare's own work in this repository (the translation text and the tools). FINAL FANTASY RESONANCE, its Japanese script and all other game content belong to SQUARE ENIX CO., LTD. and its licensors and are not covered by this license. Third-party tools stay under their owners' terms.
 
 ## Credits
 
