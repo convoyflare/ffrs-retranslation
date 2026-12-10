@@ -1,10 +1,10 @@
 [size=5][b]FINAL FANTASY RESONANCE - Faithful English Retranslation[/b][/size]
 [i]The game's script, retranslated directly from the original Japanese.[/i]
 
+[b]Author:[/b] convoyflare  |  [b]Source code:[/b] [url=https://github.com/convoyflare/ffrs-retranslation]github.com/convoyflare/ffrs-retranslation[/url]
+
 [size=4][b]About[/b][/size]
 This mod replaces the English text with a new translation of the Japanese script. It aims to keep the original meaning, tone and character personalities, without the added slang, accents and rewritten lines of the official localization. Japanese voices are recommended, since the text matches what the characters say.
-
-[b][color=#ff9900]AI-assisted translation.[/color][/b] Translated with an AI model (Claude, by Anthropic) from the Japanese, then reviewed against the Japanese and checked for consistency. It is not a professional translation, so occasional mistakes are possible. Play-tested through the [b]whole main story[/b]; post-game content was checked as text only.
 
 [size=4][b]Comparison[/b][/size]
 Chapter 2 opening (no spoilers):
@@ -44,7 +44,10 @@ FINAL FANTASY RESONANCE [b]version 1.0.1.0[/b] (Steam, PC), with the text langua
 Text only: no gameplay changes, no programs or scripts, and saves are not affected. Conflicts with other mods that change the game's text. If a game update causes problems, remove the mod.
 
 [size=4][b]Support[/b][/size]
-This mod is provided [b]as is[/b] and is complete as released. No new features or versions are planned, and updates for future game patches aren't guaranteed. If you find a clearly wrong line or text that runs past its box, you're welcome to post it in the comments with a screenshot (please use spoiler tags), but fixes aren't guaranteed.
+Provided as is. The mod is finished, and no new features are planned. Updates for future game patches are not guaranteed. If you find a clearly wrong line or text that runs past its box, post it in the comments with a screenshot (please use spoiler tags), but fixes aren't guaranteed.
+
+[size=4][b]How this was made[/b][/size]
+[b][color=#ff9900]AI-assisted.[/color][/b] The translation was produced with Claude (Anthropic) from the Japanese script, then reviewed against the Japanese and checked for consistency. Directed, reviewed and tested by convoyflare. It is not a professional translation, so occasional mistakes are possible. Play-tested through the [b]whole main story[/b]; post-game content was checked as text only.
 
 [size=4][b]Changelog[/b][/size]
 [b]1.5[/b] - Fixed the Sephiroth Vision card text, which ended mid-sentence. Both files.
@@ -54,13 +57,16 @@ This mod is provided [b]as is[/b] and is complete as released. No new features o
 [b]1.1[/b] - Consistency pass: items, skills and terms use the same name everywhere, and clue text matches across scenes. Added Official Ability Names.
 [b]1.0[/b] - Initial release.
 
+[size=4][b]Permissions[/b][/size]
+© 2026 convoyflare. The translation and tools are under the MIT License: you may use, change and share them, [b]as long as you keep the copyright notice and credit convoyflare[/b]. Don't reupload this mod as your own.
+
 [size=4][b]Credits[/b][/size]
 [list]
-[*]FINAL FANTASY RESONANCE © SQUARE ENIX CO., LTD. All rights reserved. FINAL FANTASY and SQUARE ENIX are trademarks or registered trademarks of Square Enix Holdings Co., Ltd. The original Japanese script and all game content belong to Square Enix.
-[*]Unreal Engine is a trademark of Epic Games, Inc.
 [*]Modding tools used (not included): [url=https://github.com/trumank/retoc]retoc[/url] (trumank), [url=https://github.com/atenfyr/UAssetGUI]UAssetGUI / UAssetAPI[/url] (atenfyr), [url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url] (UE4SS-RE team).
 [*]Translation produced with Claude (Anthropic).
 [/list]
 
-[size=4][b]Disclaimer[/b][/size]
-This is an [b]unofficial, non-commercial fan mod[/b]. It is not affiliated with, endorsed by, or sponsored by Square Enix, Epic Games or Anthropic. This mod is free; convoyflare does not sell it or accept payment for it (Donation Points are disabled for this mod). The translation and tools are under the MIT License: you may use, change and share them as long as you keep the copyright notice and credit convoyflare. You need your own legitimate copy of the game. The mod contains no game executables, only the modified text needed for the translation. If the rights holder requests removal, it will be taken down. Provided as is, without warranty, and convoyflare is not liable for any claim or damage arising from its use; use at your own risk.
+[size=4][b]Legal notice[/b][/size]
+FINAL FANTASY RESONANCE © SQUARE ENIX CO., LTD. All rights reserved. FINAL FANTASY and SQUARE ENIX are trademarks or registered trademarks of Square Enix Holdings Co., Ltd. The original Japanese script and all game content belong to Square Enix. Unreal Engine is a trademark of Epic Games, Inc. This is an unofficial, non-commercial fan project, not affiliated with, endorsed by or sponsored by Square Enix, Epic Games or Anthropic. It contains no original game files or executables, only the modified text needed for the translation. You need your own legitimate copy of the game. This mod is free; convoyflare does not sell it or accept payment for it. Provided as is, without warranty, and convoyflare is not liable for any claim or damage arising from its use; use at your own risk. If a rights holder asks for its removal, it will be taken down.
+
+[b]Official sources:[/b] this Nexus Mods page and the GitHub repository above are the only official sources. Copies published anywhere else are not by convoyflare.
