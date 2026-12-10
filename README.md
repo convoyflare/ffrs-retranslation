@@ -107,7 +107,7 @@ See `NOTES.md` for details.
 
 ## License
 
-© 2026 convoyflare. All rights reserved. You may read the source and use the mod to play, but not reupload, redistribute, modify for release, or sell it. See [LICENSE](LICENSE).
+© 2026 convoyflare. The translation and tools are released under the [MIT License](LICENSE): you may use, change and share them, **as long as the copyright notice and credit to convoyflare are kept**.
 
 The license covers only convoyflare's own work. Game content and third-party tools stay under their owners' terms.
 
@@ -121,8 +121,8 @@ The license covers only convoyflare's own work. Game content and third-party too
 FINAL FANTASY RESONANCE © SQUARE ENIX CO., LTD. All rights reserved. FINAL FANTASY and SQUARE ENIX are trademarks or registered trademarks of Square Enix Holdings Co., Ltd. The original Japanese script and all game content belong to Square Enix. Unreal Engine is a trademark of Epic Games, Inc. This is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by Square Enix, Epic Games or Anthropic.
 
 - It contains no original game files or executables, only the modified text needed for the translation.
-- It is free and must never be sold, bundled into paid content or put behind a paywall.
-- It is provided without warranty of any kind. Use it at your own risk.
+- This mod is free. convoyflare does not sell it or accept payment for it.
+- It is provided as is, without warranty of any kind, and convoyflare is not liable for any claim or damage arising from its use. Use it at your own risk.
 - If a rights holder asks for its removal, it will be taken down. Rights holders can make contact through the [Nexus Mods page](https://www.nexusmods.com/finalfantasyresonance/mods/255).
 
 **Official sources:** this GitHub repository and the [Nexus Mods page](https://www.nexusmods.com/finalfantasyresonance/mods/255) are the only official sources. Copies published anywhere else are not by convoyflare.

@@ -18,13 +18,13 @@
 - **Tags:** Translation, English, **AI-Generated Content** (required: Nexus's 2026 rules list translations
   under it), **AI Media** (required if you use the AI-written description or the comparison image as-is).
 
-## Permissions tab (protects against reuploads and monetisation)
-- Upload permission: **No** (don't allow reuploads anywhere).
-- Modification permission: **No** (or "ask me first").
-- Conversion / other games: **No**.
-- Asset use permission: **No**.
-- Asset use permission in mods/files being sold: **No**.
-- Commercial use / earning Donation Points with these assets: **No**.
+## Permissions tab (MIT since 2026-12-10: edits and sharing allowed, credit required)
+- Upload permission: **Yes, with credit**.
+- Modification permission: **Yes, with credit**.
+- Conversion / other games: **Yes, with credit**.
+- Asset use permission: **Yes, with credit**.
+- Asset use permission in mods/files being sold: **Yes** (MIT allows it; setting "No" here would contradict the license).
+- Commercial use: **Yes, with credit** (same reason).
 - **Donation Points: opt this mod OUT.** Otherwise Nexus pays you for downloads, which undercuts "not a paid mod".
 - Don't add a donation/Ko-fi/Patreon link on this page.
 
