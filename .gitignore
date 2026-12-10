@@ -1,0 +1,20 @@
+# Allow-list: ignore everything, then allow only source, tools, translations and docs.
+/*
+!/.gitignore
+!/NOTES.md
+!/dist/
+/dist/*
+!/dist/Nexus/
+!/install/
+/install/*
+!/install/uninstall-ffrs-mods.ps1
+!/tools/
+/tools/*
+!/tools/ffrs_*.py
+!/tools/ffrs-*.ps1
+!/tools/toggle-ffrs-sprites.ps1
+!/work/
+/work/*
+!/work/ffrs/
+/work/ffrs/*
+!/work/ffrs/loc/
